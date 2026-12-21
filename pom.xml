@@ -84,7 +84,7 @@
         <git-commit-id-maven-plugin.version>10.1.0</git-commit-id-maven-plugin.version>
 
         <!-- Other -->
-        <dbunit.version>3.5.3</dbunit.version>
+        <dbunit.version>3.5.4</dbunit.version>
     </properties>
 
 
